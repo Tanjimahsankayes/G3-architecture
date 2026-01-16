@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} */
+
+/* body{
+    width: 87%;
+    margin: 0 auto;
+} */
+
+/* shared style  */
+.work-sans-font {
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Dark 02 */
+
+.text-dark-02{
+    color: #424242;
+}
+
+/* dark 03 */
+
+.text-dark-03{
+    color: #727272;
+}
+
+/* display flex  */
+.d-flex {
+    display: flex;
+}
+
+.bg-color{
+    background-color: rgba(255, 144, 14, 0.1);
+}
+
+/* navbar style  */
+.nav-link{
+    text-decoration: none;
+    list-style: none;
+    padding: 30px;
+    font-size: 18px;
+}
+
+.brand{
+    font-size: 45px;
+    font-weight: bold;
+}
+
+
+.navbar{
+    justify-content: space-between;
+}   
+
+.navbar, .banner{
+    max-width: 1440px;
+    margin: auto;
+}
+
